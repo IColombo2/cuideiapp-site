@@ -1,0 +1,15 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Convite · Cuidei</title>
+<style>body{font-family:system-ui,sans-serif;max-width:44rem;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#1d2b2a}
+h1{color:#12705e}h2{margin-top:2rem}a{color:#12705e}li{margin:.3rem 0}table{border-collapse:collapse;margin:1rem 0}th,td{border:1px solid #ccd;padding:.4rem .6rem;text-align:left;vertical-align:top}th{background:#eef5f3}</style></head>
+<body><h1>Você recebeu um convite do Cuidei</h1>
+<p>Este convite é para acompanhar os cuidados de um familiar.</p>
+<p><strong>1.</strong> Instale o Cuidei: <a href="https://play.google.com/store/apps/details?id=app.cuidei.cuidei">abrir na Google Play</a>.</p>
+<p><strong>2.</strong> Depois de instalar, volte à mensagem e toque no link do convite de novo. Ele abre direto no app.</p>
+<p><a id="abrir" href="#">Já tenho o app: abrir o convite</a></p>
+<script>
+  // Abre o app pelo intent do Android, mantendo o código do convite.
+  var c = location.pathname.split('/convite/')[1] || '';
+  document.getElementById('abrir').href = 'intent://cuideiapp.com.br/convite/' + c +
+    '#Intent;scheme=https;package=app.cuidei.cuidei;end';
+</script><hr><p><a href="/termos">Termos de uso</a> · <a href="/privacidade">Privacidade</a> · <a href="/excluir-conta">Excluir conta</a></p></body></html>
