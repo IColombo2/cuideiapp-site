@@ -1,0 +1,12 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Cuidei · Cuidei</title>
+<style>body{font-family:system-ui,sans-serif;max-width:44rem;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#1d2b2a}
+h1{color:#12705e}h2{margin-top:2rem}a{color:#12705e}li{margin:.3rem 0}table{border-collapse:collapse;margin:1rem 0}th,td{border:1px solid #ccd;padding:.4rem .6rem;text-align:left;vertical-align:top}th{background:#eef5f3}</style></head>
+<body><div id="msg"><h1>Página não encontrada</h1><p><a href="/">Ir para o início</a></p></div>
+<script>
+  // Links de convite (/convite/<código> e /convite-equipe/<código>) mostram a página de convite.
+  var m = location.pathname.match(/^\/(convite|convite-equipe)\/[^/]+\/?$/);
+  if (m) fetch('/' + m[1] + '/').then(function (r) { return r.text(); }).then(function (h) {
+    document.open(); document.write(h); document.close();
+  });
+</script><hr><p><a href="/termos">Termos de uso</a> · <a href="/privacidade">Privacidade</a> · <a href="/excluir-conta">Excluir conta</a></p></body></html>
